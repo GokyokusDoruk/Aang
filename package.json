@@ -8,7 +8,8 @@
     "dev:lan": "vite --host",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --host",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "package:itch": "npm run build && node scripts/package-itch.mjs"
   },
   "dependencies": {
     "three": "^0.170.0"
