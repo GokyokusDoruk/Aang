@@ -20,6 +20,12 @@ npm run build      # typecheck + production build
 - Canlı adres: https://aang.dorukplays.com (Cloudflare Pages, `main` dalından otomatik derlenir)
 - Konsolda hata ayıklama: `__game.player`, `__game.camera`, `__game.config`
 
+### itch.io paketi
+`npm run package:itch` → build alır ve `release/element-arena-itch.zip` üretir (`index.html` zip'in kökünde, göreli yollar). itch.io'da: Kind of project = HTML, zip'i yükle, "This file will be played in the browser" işaretle; gömme boyutu 1280×720, "Fullscreen button" ve "Mobile friendly" (yatay) açık.
+
+### Claude Code becerileri
+`.claude/skills/` altında [threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills) (MIT, commit `def2d5b`) içinden üç beceri: `threejs-debug-profiler` (hata ayıklama / performans), `threejs-game-ui-designer` (HUD, menü, dokunmatik arayüz), `threejs-aaa-vfx-builder` (yetenek efektleri). API anahtarı isteyen üretim becerileri (3D model, ses, görsel) alınmadı.
+
 ## Kontroller
 
 | Aksiyon | Klavye/Fare | Mobil |
